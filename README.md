@@ -15,7 +15,7 @@ dans une application native rapide, avec Claude intégré au cœur de l'éditeur
 
 ![Dernière version](https://img.shields.io/github/v/release/ibrahim-stitou/lumen-releases?label=version)
 ![Téléchargements](https://img.shields.io/github/downloads/ibrahim-stitou/lumen-releases/total?label=t%C3%A9l%C3%A9chargements)
-![Powered by Claude](https://img.shields.io/badge/Powered%20by-Claude-D97757)
+
 
 <img src="assets/screenshot-debug.png" alt="Lumen pendant une session de débogage" width="900" />
 
