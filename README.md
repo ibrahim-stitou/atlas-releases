@@ -1,31 +1,36 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Logo Lumen" width="112" />
+<img src="assets/logo.png" alt="Logo Atlas" width="112" />
 
-# Lumen
+# Atlas
 
 **L'IDE léger et natif, pensé pour coder avec Claude.**
 
 Tout ce qu'on attend d'un IDE (serveurs de langage, terminal, Git, tests, débogage),
 dans une application native rapide, avec Claude intégré au cœur de l'éditeur.
 
-[![Télécharger pour Windows](https://img.shields.io/badge/Télécharger-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ibrahim-stitou/lumen-releases/releases/latest)
-[![Télécharger pour macOS](https://img.shields.io/badge/Télécharger-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ibrahim-stitou/lumen-releases/releases/latest)
-[![Télécharger pour Linux](https://img.shields.io/badge/Télécharger-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/ibrahim-stitou/lumen-releases/releases/latest)
+[![Télécharger pour Windows](https://img.shields.io/badge/Télécharger-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ibrahim-stitou/atlas-releases/releases/latest)
+[![Télécharger pour macOS](https://img.shields.io/badge/Télécharger-macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ibrahim-stitou/atlas-releases/releases/latest)
+[![Télécharger pour Linux](https://img.shields.io/badge/Télécharger-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/ibrahim-stitou/atlas-releases/releases/latest)
 
-![Dernière version](https://img.shields.io/github/v/release/ibrahim-stitou/lumen-releases?label=version)
-![Téléchargements](https://img.shields.io/github/downloads/ibrahim-stitou/lumen-releases/total?label=t%C3%A9l%C3%A9chargements)
+![Dernière version](https://img.shields.io/github/v/release/ibrahim-stitou/atlas-releases?label=version)
+![Téléchargements](https://img.shields.io/github/downloads/ibrahim-stitou/atlas-releases/total?label=t%C3%A9l%C3%A9chargements)
 
 
-<a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Démo de Lumen : ouverture rapide des fichiers, Claude modifie le code, revue du diff Git, palette de commandes, thème clair et terminal" width="900" /></a>
+<a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Démo d'Atlas : ouverture rapide des fichiers, Claude modifie le code, revue du diff Git, palette de commandes, thème clair et terminal" width="900" /></a>
 
-<sub>▶ <a href="assets/demo.mp4">Voir la démo en vidéo (MP4, 55 s)</a></sub>
+<sub>▶ <a href="assets/demo.mp4">Voir la démo en vidéo (MP4, 52 s)</a></sub>
 
 </div>
 
 ---
 
-Ce dépôt contient les **installeurs** et les **mises à jour** de Lumen. Le code source est privé.
+Ce dépôt contient les **installeurs** et les **mises à jour** d'Atlas. Le code source est libre (licence GPL-3.0) : [ibrahim-stitou/atlas](https://github.com/ibrahim-stitou/atlas).
+
+> [!NOTE]
+> **Lumen devient Atlas.** Au premier lancement, Atlas reprend les réglages, l'historique local et les clés API
+> de Lumen, sans rien effacer. Vous pouvez ensuite désinstaller Lumen. Les fichiers de la version 0.2.0 portent
+> encore le nom `Lumen_*` ; les versions suivantes seront publiées sous le nom Atlas.
 
 ## Sommaire
 
@@ -42,7 +47,7 @@ Ce dépôt contient les **installeurs** et les **mises à jour** de Lumen. Le co
 ## En images
 
 <div align="center">
-<img src="assets/screenshot-claude.png" alt="Lumen : l'éditeur et le panneau Claude, qui vient d'ajouter une méthode et son test" width="900" />
+<img src="assets/screenshot-claude.png" alt="Atlas : l'éditeur et le panneau Claude, qui vient d'ajouter une méthode et son test" width="900" />
 <br /><sub><b>Claude travaille dans votre projet</b> : lecture, modifications et tests visibles pas à pas, à côté du code.</sub>
 </div>
 
@@ -59,76 +64,76 @@ Ce dépôt contient les **installeurs** et les **mises à jour** de Lumen. Le co
 
 ## Télécharger
 
-Rendez-vous sur la page de la **[dernière version](https://github.com/ibrahim-stitou/lumen-releases/releases/latest)**
+Rendez-vous sur la page de la **[dernière version](https://github.com/ibrahim-stitou/atlas-releases/releases/latest)**
 et choisissez le fichier de votre système :
 
 | Système | Fichier | Configuration requise |
 |---|---|---|
-| **Windows** | `Lumen_x.y.z_x64-setup.exe` (recommandé) ou `Lumen_x.y.z_x64_fr-FR.msi` | Windows 10 ou 11, 64 bits |
-| **macOS** | `Lumen_x.y.z_universal.dmg` | macOS 11 Big Sur ou plus récent, Apple Silicon (M1 à M4) ou Intel |
+| **Windows** | `Atlas_x.y.z_x64-setup.exe` (recommandé) ou `Atlas_x.y.z_x64_fr-FR.msi` | Windows 10 ou 11, 64 bits |
+| **macOS** | `Atlas_x.y.z_universal.dmg` | macOS 11 Big Sur ou plus récent, Apple Silicon (M1 à M4) ou Intel |
 | **Linux** | `.AppImage` (toutes distributions), `.deb` (Ubuntu, Debian), `.rpm` (Fedora, openSUSE) | x86_64, WebKitGTK 4.1 (Ubuntu 22.04 ou plus récent) |
 
 Les fichiers `.sig` et `latest.json` servent aux mises à jour automatiques : inutile de les télécharger.
 
-L'installeur pèse quelques mégaoctets : Lumen utilise le moteur web déjà présent dans votre système
+L'installeur pèse quelques mégaoctets : Atlas utilise le moteur web déjà présent dans votre système
 au lieu d'embarquer un navigateur complet.
 
 ## Installer
 
 ### Windows
 
-1. Lancez `Lumen_x.y.z_x64-setup.exe`. L'installation se fait pour votre compte, sans droits administrateur.
+1. Lancez `Atlas_x.y.z_x64-setup.exe`. L'installation se fait pour votre compte, sans droits administrateur.
 2. Si **Windows a protégé votre ordinateur** (SmartScreen) s'affiche : cliquez sur *Informations complémentaires*,
    puis *Exécuter quand même*. Ce message apparaît parce que l'installeur n'est pas encore signé par un certificat de développeur.
-3. Lumen est ensuite dans le menu Démarrer.
+3. Atlas est ensuite dans le menu Démarrer.
 
 Le fichier `.msi` convient aux déploiements gérés (installation pour tous les utilisateurs).
 
 ### macOS
 
-1. Ouvrez `Lumen_x.y.z_universal.dmg` et glissez **Lumen** dans **Applications**.
+1. Ouvrez `Atlas_x.y.z_universal.dmg` et glissez **Atlas** dans **Applications**.
 2. Au premier lancement, macOS bloque l'app car elle n'est pas encore notarisée par Apple :
-   - faites un **clic droit** (ou Ctrl+clic) sur Lumen dans *Applications*, puis **Ouvrir**, et confirmez ;
+   - faites un **clic droit** (ou Ctrl+clic) sur Atlas dans *Applications*, puis **Ouvrir**, et confirmez ;
    - ou ouvrez *Réglages système → Confidentialité et sécurité* et cliquez sur **Ouvrir quand même**.
-3. Si macOS indique que **« Lumen est endommagé »**, ouvrez le Terminal et lancez :
+3. Si macOS indique que **« Atlas est endommagé »**, ouvrez le Terminal et lancez :
 
    ```bash
-   xattr -cr /Applications/Lumen.app
+   xattr -cr /Applications/Atlas.app
    ```
 
-   puis rouvrez Lumen. Cette commande retire la marque de quarantaine posée sur les fichiers téléchargés.
+   puis rouvrez Atlas. Cette commande retire la marque de quarantaine posée sur les fichiers téléchargés.
 
 ### Linux
 
 **AppImage** (toutes distributions) :
 
 ```bash
-chmod +x Lumen_x.y.z_amd64.AppImage
-./Lumen_x.y.z_amd64.AppImage
+chmod +x Atlas_x.y.z_amd64.AppImage
+./Atlas_x.y.z_amd64.AppImage
 ```
 
 **Debian, Ubuntu** :
 
 ```bash
-sudo apt install ./Lumen_x.y.z_amd64.deb
+sudo apt install ./Atlas_x.y.z_amd64.deb
 ```
 
 **Fedora, openSUSE** :
 
 ```bash
-sudo dnf install ./Lumen-x.y.z-1.x86_64.rpm
+sudo dnf install ./Atlas-x.y.z-1.x86_64.rpm
 ```
 
 Les mises à jour automatiques fonctionnent avec l'AppImage ; avec `.deb` et `.rpm`, installez la nouvelle version de la même façon.
 
 ## Premiers pas
 
-1. **Installez [Claude Code](https://code.claude.com)**, l'outil en ligne de commande d'Anthropic. Lumen s'appuie dessus pour tout ce qui touche à Claude.
-2. **Lancez Lumen et ouvrez un dossier** (*Fichier → Ouvrir un dossier*, ou `Ctrl+O`).
+1. **Installez [Claude Code](https://code.claude.com)**, l'outil en ligne de commande d'Anthropic. Atlas s'appuie dessus pour tout ce qui touche à Claude.
+2. **Lancez Atlas et ouvrez un dossier** (*Fichier → Ouvrir un dossier*, ou `Ctrl+O`).
 3. **Connectez-vous à Claude** depuis le panneau Claude (bouton **Compte**) : compte Claude Pro, Max ou Team,
    clé API, ou fournisseur cloud (Amazon Bedrock, Google Vertex AI, Microsoft Foundry).
 4. **Ouvrez un fichier** : si le serveur de langage manque (Python, PHP, TypeScript, Rust…),
-   cliquez sur **Installer** dans la barre d'état. Lumen l'installe pour vous.
+   cliquez sur **Installer** dans la barre d'état. Atlas l'installe pour vous.
 
 Raccourcis à connaître :
 
@@ -182,26 +187,26 @@ Sous macOS, remplacez `Ctrl` par `Cmd`.
 - Interface en **français** ou en **anglais**
 
 <div align="center">
-<img src="assets/screenshot-welcome.png" alt="Écran d'accueil de Lumen" width="900" />
+<img src="assets/screenshot-welcome.png" alt="Écran d'accueil d'Atlas" width="900" />
 </div>
 
 ## Mises à jour
 
-Lumen vérifie les nouvelles versions au démarrage. Quand il y en a une, elle est téléchargée en arrière-plan,
+Atlas vérifie les nouvelles versions au démarrage. Quand il y en a une, elle est téléchargée en arrière-plan,
 puis une notification propose **Redémarrer pour mettre à jour**.
 
-- Chaque mise à jour est **signée** : Lumen vérifie la signature avant de l'installer et refuse tout fichier non signé par l'éditeur.
-- Vérification manuelle : palette de commandes, **Lumen : rechercher des mises à jour**.
+- Chaque mise à jour est **signée** : Atlas vérifie la signature avant de l'installer et refuse tout fichier non signé par l'éditeur.
+- Vérification manuelle : palette de commandes, **Atlas : rechercher des mises à jour**.
 - Désactivation : *Paramètres → Fenêtre*.
-- Les nouveautés de chaque version sont sur la page [Releases](https://github.com/ibrahim-stitou/lumen-releases/releases).
+- Les nouveautés de chaque version sont sur la page [Releases](https://github.com/ibrahim-stitou/atlas-releases/releases).
 
 ## Confidentialité et identifiants
 
-- Lumen **ne fait pas l'authentification lui-même** : il pilote Claude Code, installé sur votre machine.
+- Atlas **ne fait pas l'authentification lui-même** : il pilote Claude Code, installé sur votre machine.
   La connexion à un compte Claude se fait par Claude Code, dans votre navigateur.
-- Une clé API ou un jeton saisi dans Lumen est rangé dans le **coffre du système**
+- Une clé API ou un jeton saisi dans Atlas est rangé dans le **coffre du système**
   (Gestionnaire d'identifiants Windows, Trousseau macOS, Secret Service sous Linux), jamais dans un fichier ni dans les journaux.
-- Lumen n'envoie **aucune télémétrie**. Les seules connexions sont celles de Claude Code, de Git et GitHub que vous utilisez,
+- Atlas n'envoie **aucune télémétrie**. Les seules connexions sont celles de Claude Code, de Git et GitHub que vous utilisez,
   des serveurs de langage que vous installez, et la vérification des mises à jour sur ce dépôt.
 
 ## Questions fréquentes
@@ -214,28 +219,28 @@ Pour les fonctions Claude, oui : un compte Claude (Pro, Max, Team) ou une clé A
 Les installeurs ne sont pas encore signés par un certificat de développeur payant. L'application est la même ;
 seule la première ouverture demande une confirmation (voir [Installer](#installer)).
 
-**Lumen remplace-t-il VS Code ?**
-Lumen reprend les usages courants (palette, `launch.json`, raccourcis proches) dans une application native plus légère.
+**Atlas remplace-t-il VS Code ?**
+Atlas reprend les usages courants (palette, `launch.json`, raccourcis proches) dans une application native plus légère.
 Il ne charge pas les extensions VS Code.
 
 **Où sont mes paramètres ?**
-*Paramètres* (`Ctrl+,`), ou le fichier `settings.json` dans `%APPDATA%\Lumen` (Windows),
-`~/Library/Application Support/Lumen` (macOS), `~/.config/Lumen` (Linux).
+*Paramètres* (`Ctrl+,`), ou le fichier `settings.json` dans `%APPDATA%\Atlas` (Windows),
+`~/Library/Application Support/Atlas` (macOS), `~/.config/Atlas` (Linux).
 
 **Comment désinstaller ?**
-Windows : *Paramètres → Applications → Lumen → Désinstaller*. macOS : glissez Lumen dans la corbeille.
-Linux : supprimez l'AppImage, ou `sudo apt remove lumen` / `sudo dnf remove lumen`.
+Windows : *Paramètres → Applications → Atlas → Désinstaller*. macOS : glissez Atlas dans la corbeille.
+Linux : supprimez l'AppImage, ou `sudo apt remove atlas` / `sudo dnf remove atlas`.
 
 ## Signaler un problème
 
-Ouvrez une [issue](https://github.com/ibrahim-stitou/lumen-releases/issues) en indiquant :
+Ouvrez une [issue](https://github.com/ibrahim-stitou/atlas-releases/issues) en indiquant :
 
-- votre système et la version de Lumen (palette de commandes, **Lumen : à propos**) ;
+- votre système et la version d'Atlas (palette de commandes, **Atlas : à propos**) ;
 - ce que vous faisiez, ce que vous attendiez et ce qui s'est passé ;
 - si possible, le contenu de la vue **Sortie** (`Ctrl+J`, onglet Sortie).
 
 ---
 
 <div align="center">
-<sub>Lumen est un projet indépendant, non affilié à Anthropic. « Claude » est une marque d'Anthropic.</sub>
+<sub>Atlas est un projet indépendant, non affilié à Anthropic. « Claude » est une marque d'Anthropic.</sub>
 </div>
