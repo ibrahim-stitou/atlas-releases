@@ -29,8 +29,7 @@ Ce dépôt contient les **installeurs** et les **mises à jour** d'Atlas. Le cod
 
 > [!NOTE]
 > **Lumen devient Atlas.** Au premier lancement, Atlas reprend les réglages, l'historique local et les clés API
-> de Lumen, sans rien effacer. Vous pouvez ensuite désinstaller Lumen. Les fichiers de la version 0.2.0 portent
-> encore le nom `Lumen_*` ; les versions suivantes seront publiées sous le nom Atlas.
+> de Lumen, sans rien effacer. Vous pouvez ensuite désinstaller Lumen.
 
 ## Sommaire
 
