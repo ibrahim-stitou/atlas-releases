@@ -17,7 +17,9 @@ dans une application native rapide, avec Claude intégré au cœur de l'éditeur
 ![Téléchargements](https://img.shields.io/github/downloads/ibrahim-stitou/lumen-releases/total?label=t%C3%A9l%C3%A9chargements)
 
 
-<img src="assets/screenshot-debug.png" alt="Lumen pendant une session de débogage" width="900" />
+<a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Démo de Lumen : ouverture rapide des fichiers, Claude modifie le code, revue du diff Git, palette de commandes, thème clair et terminal" width="900" /></a>
+
+<sub>▶ <a href="assets/demo.mp4">Voir la démo en vidéo (MP4, 55 s)</a></sub>
 
 </div>
 
@@ -27,6 +29,7 @@ Ce dépôt contient les **installeurs** et les **mises à jour** de Lumen. Le co
 
 ## Sommaire
 
+- [En images](#en-images)
 - [Télécharger](#télécharger)
 - [Installer](#installer) : [Windows](#windows) · [macOS](#macos) · [Linux](#linux)
 - [Premiers pas](#premiers-pas)
@@ -35,6 +38,24 @@ Ce dépôt contient les **installeurs** et les **mises à jour** de Lumen. Le co
 - [Confidentialité et identifiants](#confidentialité-et-identifiants)
 - [Questions fréquentes](#questions-fréquentes)
 - [Signaler un problème](#signaler-un-problème)
+
+## En images
+
+<div align="center">
+<img src="assets/screenshot-claude.png" alt="Lumen : l'éditeur et le panneau Claude, qui vient d'ajouter une méthode et son test" width="900" />
+<br /><sub><b>Claude travaille dans votre projet</b> : lecture, modifications et tests visibles pas à pas, à côté du code.</sub>
+</div>
+
+<table>
+<tr>
+<td width="50%"><img src="assets/screenshot-git.png" alt="Diff Git côte à côte avec indexation bloc par bloc" /><br /><sub><b>Git intégré</b> : diff côte à côte, indexation bloc par bloc.</sub></td>
+<td width="50%"><img src="assets/screenshot-palette.png" alt="Palette de commandes groupée par catégorie" /><br /><sub><b>Palette de commandes</b> : commandes récentes en tête, raccourcis visibles.</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/screenshot-light.png" alt="Thème clair avec le terminal intégré" /><br /><sub><b>Thèmes et terminal</b> : thème clair GitHub, terminal en onglets.</sub></td>
+<td width="50%"><img src="assets/screenshot-debug.png" alt="Session de débogage avec points d'arrêt et variables" /><br /><sub><b>Débogage</b> : points d'arrêt, variables, pile d'appels.</sub></td>
+</tr>
+</table>
 
 ## Télécharger
 
@@ -161,7 +182,7 @@ Sous macOS, remplacez `Ctrl` par `Cmd`.
 - Interface en **français** ou en **anglais**
 
 <div align="center">
-<img src="assets/screenshot-editor.png" alt="L'éditeur Lumen : actions Claude au-dessus des fonctions, blame en ligne, panneau Claude" width="900" />
+<img src="assets/screenshot-welcome.png" alt="Écran d'accueil de Lumen" width="900" />
 </div>
 
 ## Mises à jour
