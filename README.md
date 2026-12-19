@@ -17,9 +17,9 @@ dans une application native rapide, avec Claude intégré au cœur de l'éditeur
 ![Téléchargements](https://img.shields.io/github/downloads/ibrahim-stitou/atlas-releases/total?label=t%C3%A9l%C3%A9chargements)
 
 
-<a href="assets/demo.mp4"><img src="assets/demo.gif" alt="Démo d'Atlas : ouverture rapide des fichiers, Claude modifie le code, revue du diff Git, palette de commandes, thème clair et terminal" width="900" /></a>
+<a href="https://youtu.be/5FtUp2TsP_A"><img src="docs/assets/demo.gif" alt="Atlas demo: quick file opening, Claude editing code, Git diff review, command palette, light theme, and integrated terminal" width="900" /></a>
 
-<sub>▶ <a href="assets/demo.mp4">Voir la démo en vidéo (MP4, 52 s)</a></sub>
+<sub>▶ <a href="https://youtu.be/5FtUp2TsP_A">Watch the full video demo on YouTube (52 s)</a></sub>
 
 </div>
 
